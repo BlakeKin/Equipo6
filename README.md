@@ -35,3 +35,16 @@ python src/generar_envios_hoy.py
 python src/filtrar_alertas.py
 streamlit run src/app_alerta_nexa.py
 ```
+
+
+## Seguridad y datos de prueba
+**Todos los datos de este repositorio son ficticios.** Los pedidos, envíos, inventarios y clientes de `data/` fueron creados por el equipo para el curso; ningún archivo contiene nombres, teléfonos, correos, CURP ni datos de pago de personas reales.
+
+Medidas que tomamos para proteger la información:
+- **Credenciales fuera del código:** tokens y contraseñas se leen de un archivo `.env` (ignorado por Git). En el repositorio solo está `.env.example`, sin valores.
+- **`.gitignore` desde el inicio:** plantilla de Python de GitHub más `.env`, `salidas/`, `*.log` y cualquier `*_reales.csv`.
+- **Clientes anonimizados:** se identifican solo con un ID (`C01`, `C02`…) y su segmento; sin datos de contacto.
+- **Revisión automática antes de cada commit:** `python tools/revisar_seguridad.py` busca credenciales, teléfonos, CURP y correos personales; debe terminar en 0 hallazgos.
+- **Revisión cruzada:** ningún cambio entra a `main` sin un Pull Request aprobado por un compañero distinto al autor, con el checklist de revisión.
+- **Hallazgos corregidos en esta revisión:** (1) un token de WhatsApp escrito en `alerta_stock_bajo.py` se movió a `.env`; (2) un archivo de clientes con nombres y teléfonos se reemplazó por `clientes_segmentos.csv`, solo con IDs.
+- **Uso de IA:** no subimos datos personales ni credenciales a herramientas públicas de IA (ver política de uso de IA del proyecto).
