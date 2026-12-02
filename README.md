@@ -5,7 +5,15 @@ Incluye requisitos, diseño, un modelo predictivo de pedidos tardíos y dos prot
 **Alerta Nexa** (avisos de pedidos con riesgo de retraso) y la **alerta automática de stock bajo**.
 
 ## Integrantes
-_Se agregan en el Pull Request `feature/actualizar-readme`._
+| Integrante | Rol |
+|---|---|
+| Joshua Robles Pérez | Organización |
+| Francisco Guadalupe Morales González | Datos |
+| Juan Pablo López de la Paz | Logística |
+| Yael Daniel Padilla Salazar | Ventas |
+| Sergio Alfonso Pacheco Vega | Distribución |
+| Juan Alexandro Espinosa Peña | Pronóstico |
+| Jesús Roberto Ávila Ojeda | Líder S&OP |
 
 ## Estructura del repositorio
 | Carpeta | Contenido | Sesiones |
