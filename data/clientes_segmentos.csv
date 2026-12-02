@@ -1,0 +1,21 @@
+id_cliente,tipo,canal,segmento_rfm
+C01,B2B,Farmacia,Potenciales leales
+C02,B2B,Farmacia,Nuevos
+C03,B2C,Mercado Libre,Potenciales leales
+C04,B2B,Gimnasio,Potenciales leales
+C05,B2B,Gimnasio,En riesgo
+C06,B2C,Tienda en línea,Perdidos
+C07,B2B,Farmacia,Leales
+C08,B2C,Mercado Libre,Perdidos
+C09,B2C,Mercado Libre,Necesitan atención
+C10,B2B,Farmacia,Leales
+C11,B2B,Farmacia,Perdidos
+C12,B2C,Mercado Libre,Campeones
+C13,B2B,Gimnasio,Leales
+C14,B2B,Gimnasio,Potenciales leales
+C15,B2B,Gimnasio,Potenciales leales
+C16,B2C,Mercado Libre,Potenciales leales
+C17,B2C,Mercado Libre,Necesitan atención
+C18,B2C,Mercado Libre,Potenciales leales
+C19,B2C,Mercado Libre,Leales
+C20,B2C,Tienda en línea,Campeones
